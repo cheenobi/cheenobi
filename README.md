@@ -10,4 +10,4 @@ At [Hyper](https://usehyper.ai), we build and test AI agents that connect the so
 
 ## Find me
 
-[Hyper](https://usehyper.ai) · [X](https://twitter.com/cheenobi) · [Wellfound](https://www.wellfound.com/cheenobi)
+[Hyper](https://usehyper.ai) · [X](https://twitter.com/cheenobii) · [Wellfound](https://www.wellfound.com/cheenobi)
