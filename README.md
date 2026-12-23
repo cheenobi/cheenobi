@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Rob McElvenny
 
-<!--
-**cheenobi/cheenobi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software engineer turned entrepreneur · Miami**
 
-Here are some ideas to get you started:
+*Documenting how to survive the singularity, one business at a time.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Building at Hyper
+
+At [Hyper](https://usehyper.ai), we build and test AI agents that connect the software teams already use—from routing sales inquiries to reconciling invoices and flagging exceptions.
+
+## Find me
+
+[Hyper](https://usehyper.ai) · [X](https://twitter.com/cheenobi) · [Wellfound](https://www.wellfound.com/cheenobi)
