@@ -6,8 +6,7 @@
 
 ## Building at Hyper
 
-At [Hyper](https://usehyper.ai), we build and test AI agents that connect the software teams already use—from routing sales inquiries to reconciling invoices and flagging exceptions.
-
+[Hyper](https://usehyper.ai)
 ## Find me
 
 [Hyper](https://usehyper.ai) · [X](https://twitter.com/cheenobii) · [Wellfound](https://www.wellfound.com/cheenobi)
