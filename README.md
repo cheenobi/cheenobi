@@ -9,5 +9,5 @@ I design, harden, and deploy production Kubernetes, cloud security, and AI agent
 - **Defense Unicorns** — Platform Engineer (2023–2025). Production Kubernetes (RKE2, EKS, AKS), GitOps (ArgoCD, Flux, Helm), and air-gapped cloud security for high-compliance defense environments.
 - **OPSWAT** — SRE / DevOps & ML Engineering (2021–2023). Critical-infrastructure cybersecurity, deployment automation, and MLOps.
 
-### Contact
-[usehyper.ai](https://usehyper.ai) · [hello@usehyper.ai](mailto:hello@usehyper.ai) · [Wellfound](https://www.wellfound.com/cheenobi)
+### Links
+[usehyper.ai](https://usehyper.ai) · [LinkedIn](https://www.linkedin.com/in/robertmcelvenny/) · [Wellfound](https://www.wellfound.com/cheenobi) · [hello@usehyper.ai](mailto:hello@usehyper.ai)
